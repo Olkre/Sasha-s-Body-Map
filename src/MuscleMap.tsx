@@ -2617,7 +2617,7 @@ export default function MuscleMap() {
           </div>
         </div>
         <nav className="page-footer__links" aria-label="Footer links">
-          <a href="https://sgym.space" target="_blank" rel="noopener noreferrer">
+          <a href="https://sgym.fyi" target="_blank" rel="noopener noreferrer">
             <img className="page-footer__app-icon" src={`${ASSET_BASE_URL}favicon.png`} alt="" aria-hidden="true" />
             Main site
           </a>
