@@ -127,3 +127,7 @@ The state-machine controls and transitions are also available inline:
 - The root Vite config uses a relative base path, so the production build can be served from a subdirectory.
 - AI estimation is optional; the body map, manual controls, and bundled animation demos work locally without it.
 - `react/components` is source code rather than a published npm entry point. Add a library build and package exports before publishing this repository to npm.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
